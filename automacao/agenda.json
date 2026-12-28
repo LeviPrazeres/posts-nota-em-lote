@@ -484,7 +484,7 @@
       "tipo": "imagem",
       "data": "2027-01-25",
       "hora": "10:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/post-25-01.jpg"
       ],
@@ -505,7 +505,7 @@
       "tipo": "imagem",
       "data": "2027-01-26",
       "hora": "10:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/post-26-01.jpg"
       ],
