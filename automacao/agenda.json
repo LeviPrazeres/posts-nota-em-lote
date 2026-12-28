@@ -1343,6 +1343,96 @@
         "dicas/dica-07-01.jpg"
       ],
       "legenda": "Tem cliente que acha que a carta de correção resolve tudo. Não resolve. 😅 Valor, imposto, quantidade, troca de destinatário e data ficam de fora. Manda este post para ele antes do próximo pedido.\n\n#contabilidade #contador #cartadecorrecao #notafiscaleletronica #departamentofiscal"
+    },
+    {
+      "id": "story-2026-12-29-09h",
+      "tipo": "story",
+      "data": "2026-12-29",
+      "hora": "09:00",
+      "ativo": true,
+      "arquivos": [
+        "dezembro-2026/stories/story-29-12-09h.jpg"
+      ]
+    },
+    {
+      "id": "story-2026-12-29-12h",
+      "tipo": "story",
+      "data": "2026-12-29",
+      "hora": "12:00",
+      "ativo": true,
+      "arquivos": [
+        "dezembro-2026/stories/story-29-12-12h.jpg"
+      ]
+    },
+    {
+      "id": "story-2026-12-29-18h",
+      "tipo": "story",
+      "data": "2026-12-29",
+      "hora": "18:00",
+      "ativo": true,
+      "arquivos": [
+        "dezembro-2026/stories/story-29-12-18h.jpg"
+      ]
+    },
+    {
+      "id": "story-2026-12-30-09h",
+      "tipo": "story",
+      "data": "2026-12-30",
+      "hora": "09:00",
+      "ativo": true,
+      "arquivos": [
+        "dezembro-2026/stories/story-30-12-09h.jpg"
+      ]
+    },
+    {
+      "id": "story-2026-12-30-12h",
+      "tipo": "story",
+      "data": "2026-12-30",
+      "hora": "12:00",
+      "ativo": true,
+      "arquivos": [
+        "dezembro-2026/stories/story-30-12-12h.jpg"
+      ]
+    },
+    {
+      "id": "story-2026-12-30-18h",
+      "tipo": "story",
+      "data": "2026-12-30",
+      "hora": "18:00",
+      "ativo": true,
+      "arquivos": [
+        "dezembro-2026/stories/story-30-12-18h.jpg"
+      ]
+    },
+    {
+      "id": "story-2026-12-31-09h",
+      "tipo": "story",
+      "data": "2026-12-31",
+      "hora": "09:00",
+      "ativo": true,
+      "arquivos": [
+        "dezembro-2026/stories/story-31-12-09h.jpg"
+      ]
+    },
+    {
+      "id": "story-2026-12-31-12h",
+      "tipo": "story",
+      "data": "2026-12-31",
+      "hora": "12:00",
+      "ativo": true,
+      "arquivos": [
+        "dezembro-2026/stories/story-31-12-12h.jpg"
+      ]
+    },
+    {
+      "id": "story-2026-12-31-18h",
+      "tipo": "story",
+      "data": "2026-12-31",
+      "hora": "18:00",
+      "ativo": true,
+      "arquivos": [
+        "dezembro-2026/stories/story-31-12-18h.mp4"
+      ]
     }
   ]
 }
