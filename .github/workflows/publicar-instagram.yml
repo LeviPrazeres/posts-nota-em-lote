@@ -2,9 +2,10 @@ name: Publicar no Instagram
 
 on:
   schedule:
-    # A cada 30 minutos, das 10h às 21h de Brasília. O script publica só o que já venceu hoje.
-    - cron: '7,37 10-21 * * *'
-      timezone: 'America/Sao_Paulo'
+    # A cada 15 minutos, das 10h às 21h de Brasília. O script publica só o que já venceu hoje.
+    # Horários em UTC: Brasília + 3 horas.
+    - cron: '7,22,37,52 13-23 * * *'
+    - cron: '7,22,37,52 0 * * *'
   workflow_dispatch:
     inputs:
       modo:

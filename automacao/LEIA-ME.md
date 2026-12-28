@@ -1,6 +1,6 @@
 # Publicação automática no Instagram
 
-O workflow `Publicar no Instagram` roda a cada 30 minutos, das 10h às 21h de Brasília, e publica o que está em `agenda.json` com `"ativo": true`, data de hoje e hora já vencida.
+O workflow `Publicar no Instagram` roda a cada 15 minutos, das 10h às 21h de Brasília, e publica o que está em `agenda.json` com `"ativo": true`, data de hoje e hora já vencida.
 
 - `agenda.json`: o que sai, quando e com qual legenda. Tipos: `story`, `imagem`, `carrossel`, `reel`. `"ia": true` liga o rótulo de IA.
 - `publicados.json`: registro do que já saiu. Evita repetição. Um item `"publicando"` falhou no meio: confira no Instagram e, se não saiu, apague a linha dele.
