@@ -23,6 +23,21 @@
       "legenda": "Somos a Synex AI e criamos o Nota em Lote, um programa para escritórios de contabilidade baixarem as notas da SEFAZ em lote. Segue a gente para conhecer. 👋\n\n#contabilidade #contador #escritoriocontabil #notafiscal #synexai"
     },
     {
+      "id": "resumo-2026-12-28",
+      "tipo": "carrossel",
+      "data": "2026-12-28",
+      "hora": "18:00",
+      "ativo": true,
+      "arquivos": [
+        "noticias/resumo-2026-12-28-tela-1.jpg",
+        "noticias/resumo-2026-12-28-tela-2.jpg",
+        "noticias/resumo-2026-12-28-tela-3.jpg",
+        "noticias/resumo-2026-12-28-tela-4.jpg",
+        "noticias/resumo-2026-12-28-tela-5.jpg"
+      ],
+      "legenda": "O que mudou para o seu escritório nesta semana: reforma, salário mínimo, split payment e Dmed. 📰 Arrasta para ver o que fazer em cada caso e salva para mostrar à equipe. Qual dessas mais mexe com os seus clientes?\n\n#contabilidade #contador #reformatributaria #salariominimo #escritoriocontabil"
+    },
+    {
       "id": "feed-2027-01-01",
       "tipo": "imagem",
       "data": "2027-01-01",
