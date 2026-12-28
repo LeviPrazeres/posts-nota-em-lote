@@ -9,9 +9,9 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: 'teste = confere tudo e não publica; publicar = publica o que já venceu hoje'
+        description: 'teste = confere tudo e não publica; publicar = publica o que já venceu hoje; aviso = manda um aviso de teste'
         type: choice
-        options: [teste, publicar]
+        options: [teste, publicar, aviso]
         default: teste
 
 permissions:

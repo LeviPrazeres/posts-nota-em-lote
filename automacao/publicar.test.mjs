@@ -37,7 +37,7 @@ async function rodar({ itens, modo = 'publicar', usuario = 'synexai_oficial', fa
     const url = new URL(req.url, 'http://x');
     chamadas.push({ metodo: req.method, caminho: url.pathname, corpo: texto && JSON.parse(texto) });
     const responder = (o, s = 200) => { res.writeHead(s); res.end(JSON.stringify(o)); };
-    if (url.pathname.includes('/issues')) return responder(req.method === 'GET' ? [] : {});
+    if (url.pathname.includes('/issues')) return falhar === 'aviso' ? responder({}, 500) : responder(req.method === 'GET' ? [] : { number: 1 });
     if (falhar === 'token') return responder({ error: { code: 190, message: 'x' } }, 400);
     if (url.pathname.endsWith('/me/assigned_instagram_accounts')) return responder({ data: [{ id: '9', username: usuario }] });
     if (url.pathname.endsWith('/me')) return responder({ user_id: '9', username: usuario });
@@ -63,8 +63,9 @@ async function rodar({ itens, modo = 'publicar', usuario = 'synexai_oficial', fa
   const publicacoes = chamadas.filter((c) => c.caminho.endsWith('/media_publish')).length;
   const criados = chamadas.filter((c) => c.caminho.endsWith('/media')).map((c) => c.corpo);
   const avisos = chamadas.filter((c) => c.metodo === 'POST' && c.caminho.endsWith('/issues'));
+  const comentarios = chamadas.filter((c) => c.caminho.endsWith('/comments')).map((c) => c.corpo.body);
   const remoto = semPush ? null : JSON.parse(git(raiz, '--git-dir=origem.git', 'show', 'main:automacao/publicados.json'));
-  return { primeira, segunda, publicacoes, criados, avisos, remoto };
+  return { primeira, segunda, publicacoes, criados, avisos, comentarios, remoto };
 }
 
 const deHoje = (id) => ({ ...agenda.itens.find((i) => i.id === id), data: hoje, hora: '00:00', ativo: true });
@@ -98,6 +99,8 @@ test('publica cada tipo uma única vez, com o rótulo de IA no Reel', async () =
   assert.equal(r.criados.find((c) => c.media_type === 'REELS').is_ai_generated, true);
   assert.equal(r.criados.find((c) => c.media_type === 'CAROUSEL').children.length, 5);
   assert.ok(Object.values(r.remoto).every((v) => v.situacao === 'publicado'));
+  assert.equal(r.comentarios.length, 4);
+  assert.match(r.comentarios[0], /^✅ @LeviPrazeres Story publicado às \d\d:\d\d/);
 });
 
 test('aceita também o token do login antigo', async () => {
@@ -111,6 +114,20 @@ test('no teste não publica nada', async () => {
   assert.equal(r.primeira.codigo, 0, r.primeira.saida);
   assert.equal(r.criados.length, 2);
   assert.equal(r.publicacoes, 0);
+});
+
+test('o modo aviso só manda o aviso de teste', async () => {
+  const r = await rodar({ itens: [deHoje('story-2027-01-02')], modo: 'aviso' });
+  assert.equal(r.primeira.codigo, 0, r.primeira.saida);
+  assert.equal(r.criados.length, 0);
+  assert.match(r.comentarios[0], /Teste de aviso/);
+});
+
+test('se o aviso falhar, a publicação continua valendo', async () => {
+  const r = await rodar({ itens: [deHoje('story-2027-01-02')], falhar: 'aviso' });
+  assert.equal(r.primeira.codigo, 0, r.primeira.saida);
+  assert.equal(r.publicacoes, 1);
+  assert.equal(r.remoto['story-2027-01-02'].situacao, 'publicado');
 });
 
 test('falha ao publicar avisa e não repete', async () => {

@@ -123,21 +123,55 @@ function gravarRegistro(registro, mensagem) {
   }
 }
 
-async function avisar(falhas) {
+async function github(caminho, dados) {
+  const resposta = await fetch(`${process.env.GITHUB_API_URL || 'https://api.github.com'}/repos/${REPO}/${caminho}`, {
+    method: dados ? 'POST' : 'GET',
+    body: dados && JSON.stringify(dados),
+    headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, Accept: 'application/vnd.github+json' },
+    signal: AbortSignal.timeout(30000),
+  });
+  if (!resposta.ok) throw new Error(`GitHub respondeu ${resposta.status}`);
+  return resposta.json();
+}
+
+const issueAberta = async (titulo) =>
+  (await github('issues?state=open&per_page=100')).find((i) => i.title === titulo);
+
+// A menção ao dono do repositório é o que faz o GitHub mandar e-mail e notificação no celular.
+const DONO = `@${REPO.split('/')[0]}`;
+
+async function comentarAviso(texto) {
+  const titulo = 'Avisos de publicação';
+  const issue = await issueAberta(titulo)
+    || await github('issues', { title: titulo, body: 'O robô comenta aqui a cada publicação. Deixe este aviso aberto.' });
+  await github(`issues/${issue.number}/comments`, { body: texto });
+}
+
+async function avisarPublicacao(item, midiaId) {
+  const { permalink } = await instagram('GET', midiaId, { fields: 'permalink' }).catch(() => ({}));
+  const nome = { story: 'Story', imagem: 'Post', carrossel: 'Carrossel', reel: 'Vídeo' }[item.tipo];
+  const resumo = item.legenda ? `\n\n> ${item.legenda.split('\n')[0]}` : '';
+  const texto = `✅ ${DONO} ${nome} publicado às ${agoraEmBrasilia().hora} (agendado para ${item.hora}).`
+    + `${resumo}${permalink ? `\n\n[Ver no Instagram](${permalink})` : ''}`;
+  await comentarAviso(texto);
+}
+
+async function avisarFalha(falhas) {
   if (TESTE || !process.env.GITHUB_TOKEN) return;
   const titulo = 'A publicação automática falhou';
-  const chamar = (caminho, opcoes = {}) => fetch(`${process.env.GITHUB_API_URL || 'https://api.github.com'}/repos/${REPO}/${caminho}`, {
-    ...opcoes, headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, Accept: 'application/vnd.github+json' },
-  });
-  const abertos = await (await chamar('issues?state=open&per_page=100')).json();
-  if (Array.isArray(abertos) && abertos.some((i) => i.title === titulo)) return;
-  await chamar('issues', {
-    method: 'POST',
-    body: JSON.stringify({ title: titulo, body: `${falhas.map((f) => `- ${f}`).join('\n')}\n\nFeche este aviso depois de resolver.` }),
+  // Um aviso aberto por vez, para não repetir a cada rodada.
+  if (await issueAberta(titulo)) return;
+  await github('issues', {
+    title: titulo,
+    body: `⚠️ ${DONO}\n\n${falhas.map((f) => `- ${f}`).join('\n')}\n\nFeche este aviso depois de resolver.`,
   });
 }
 
 async function principal() {
+  if (process.env.MODO === 'aviso') {
+    await comentarAviso(`🔔 ${DONO} Teste de aviso. Se você recebeu isto, está tudo certo.`);
+    return console.log('Aviso de teste enviado.');
+  }
   if (!TOKEN) throw new Error('Falta o segredo INSTAGRAM_TOKEN no repositório.');
   const { conta: esperada, itens } = lerJson(join(PASTA, 'agenda.json'));
   const registro = lerJson(REGISTRO);
@@ -171,6 +205,7 @@ async function principal() {
       registro[item.id] = { situacao: 'publicado', em: new Date().toISOString(), midia: id };
       gravarRegistro(registro, `Publica ${item.id}`);
       console.log(`✓ ${item.id}: publicado.`);
+      await avisarPublicacao(item, id).catch((e) => console.error(`Publicado, mas sem aviso: ${e.message}`));
     } catch (erro) {
       const extra = registro[item.id]?.situacao === 'publicando'
         ? ' Confira no Instagram se saiu: ele não será repetido sozinho.' : '';
@@ -184,6 +219,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   principal().catch(async (erro) => {
     console.error(`✗ ${erro.message}`);
     process.exitCode = 1;
-    await avisar(erro.falhas || [erro.message]).catch((e) => console.error(`Não consegui abrir o aviso: ${e.message}`));
+    await avisarFalha(erro.falhas || [erro.message]).catch((e) => console.error(`Não consegui abrir o aviso: ${e.message}`));
   });
 }

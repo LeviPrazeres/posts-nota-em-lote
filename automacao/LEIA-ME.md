@@ -14,4 +14,6 @@ Configuração no GitHub, em Settings > Secrets and variables > Actions:
 
 Para testar sem publicar: Actions > Publicar no Instagram > Run workflow > `teste`.
 
+Avisos: a cada publicação o robô comenta na issue "Avisos de publicação" e menciona o dono do repositório. Se algo falhar, abre a issue "A publicação automática falhou". Para testar o aviso: Run workflow > `aviso`.
+
 Testes do script: `node --test automacao/publicar.test.mjs`
