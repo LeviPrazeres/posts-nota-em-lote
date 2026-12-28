@@ -38,6 +38,7 @@ async function rodar({ itens, modo = 'publicar', usuario = 'synexai_oficial', fa
     chamadas.push({ metodo: req.method, caminho: url.pathname, corpo: texto && JSON.parse(texto) });
     const responder = (o, s = 200) => { res.writeHead(s); res.end(JSON.stringify(o)); };
     if (url.pathname.includes('/issues')) return responder(req.method === 'GET' ? [] : {});
+    if (url.pathname.endsWith('/debug_token')) return responder({ data: { type: 'SYSTEM_USER', expires_at: 0, data_access_expires_at: 1800000000 } });
     if (falhar === 'token') return responder({ error: { code: 190, message: 'x' } }, 400);
     if (url.pathname.endsWith('/me/assigned_instagram_accounts')) return responder({ data: [{ id: '9', username: usuario }] });
     if (url.pathname.endsWith('/me')) return responder({ user_id: '9', username: usuario });
@@ -111,6 +112,14 @@ test('no teste não publica nada', async () => {
   assert.equal(r.primeira.codigo, 0, r.primeira.saida);
   assert.equal(r.criados.length, 2);
   assert.equal(r.publicacoes, 0);
+});
+
+test('mostra a validade da chave sem mostrar a chave', async () => {
+  const r = await rodar({ itens: [deHoje('story-2027-01-02')], modo: 'chave' });
+  assert.equal(r.primeira.codigo, 0, r.primeira.saida);
+  assert.match(r.primeira.saida, /SYSTEM_USER: validade não vence; acesso aos dados 2027-01-15/);
+  assert.ok(!r.primeira.saida.includes('tok-123'));
+  assert.equal(r.criados.length, 0);
 });
 
 test('falha ao publicar avisa e não repete', async () => {
