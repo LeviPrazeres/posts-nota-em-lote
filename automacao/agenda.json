@@ -2,6 +2,17 @@
   "conta": "synexai_oficial",
   "itens": [
     {
+      "id": "feed-2027-01-01",
+      "tipo": "imagem",
+      "data": "2027-01-01",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-01-01.jpg"
+      ],
+      "legenda": "Somos a Synex AI e criamos o Nota em Lote, um programa para escritórios de contabilidade baixarem as notas da SEFAZ em lote. Segue a gente para conhecer. Feliz ano novo! 🎉\n\n#contabilidade #contador #escritoriocontabil #notafiscal #synexai"
+    },
+    {
       "id": "story-2027-01-01",
       "tipo": "story",
       "data": "2027-01-01",
@@ -10,6 +21,17 @@
       "arquivos": [
         "janeiro-2027/stories/story-01-01.mp4"
       ]
+    },
+    {
+      "id": "feed-2027-01-02",
+      "tipo": "imagem",
+      "data": "2027-01-02",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-02-01.jpg"
+      ],
+      "legenda": "O Nota em Lote busca na SEFAZ as notas das empresas do seu escritório, uma atrás da outra, sem você repetir o processo em cada uma. Quer ver funcionando? Manda \"demonstração\" no direct. 📩\n\n#contabilidade #contador #sefaz #notafiscal #automacaocontabil"
     },
     {
       "id": "story-2027-01-02",
@@ -22,6 +44,20 @@
       ]
     },
     {
+      "id": "feed-2027-01-03",
+      "tipo": "carrossel",
+      "data": "2027-01-03",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-03-01-tela-1.jpg",
+        "janeiro-2027/post-03-01-tela-2.jpg",
+        "janeiro-2027/post-03-01-tela-3.jpg",
+        "janeiro-2027/post-03-01-tela-4.jpg"
+      ],
+      "legenda": "São três passos: importe as empresas por planilha, escolha o que baixar e confira o que falta. ✅ Arrasta para ver cada um e salva para mostrar à equipe.\n\n#contabilidade #contador #escritoriocontabil #sefaz #automacaocontabil"
+    },
+    {
       "id": "story-2027-01-03",
       "tipo": "story",
       "data": "2027-01-03",
@@ -30,6 +66,17 @@
       "arquivos": [
         "janeiro-2027/stories/story-03-01.jpg"
       ]
+    },
+    {
+      "id": "feed-2027-01-04",
+      "tipo": "imagem",
+      "data": "2027-01-04",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-04-01.jpg"
+      ],
+      "legenda": "Você fecha o mês, e aí chega a mensagem: \"esqueci de te mandar uma nota\". 😅 Com o Nota em Lote, você busca as notas na SEFAZ e vê o que falta antes de fechar. Já passou por isso? Conta aqui.\n\n#contabilidade #contador #fechamentocontabil #notafiscal #rotinacontabil"
     },
     {
       "id": "story-2027-01-04",
@@ -42,6 +89,17 @@
       ]
     },
     {
+      "id": "feed-2027-01-05",
+      "tipo": "imagem",
+      "data": "2027-01-05",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-05-01.jpg"
+      ],
+      "legenda": "Simples Nacional, Lucro Presumido, Lucro Real e MEI: no painel do Nota em Lote, você filtra as empresas por regime. 📊 Quer ver na prática? Chama no direct.\n\n#contabilidade #contador #simplesnacional #lucropresumido #lucroreal"
+    },
+    {
       "id": "story-2027-01-05",
       "tipo": "story",
       "data": "2027-01-05",
@@ -50,6 +108,20 @@
       "arquivos": [
         "janeiro-2027/stories/story-05-01.jpg"
       ]
+    },
+    {
+      "id": "feed-2027-01-06",
+      "tipo": "carrossel",
+      "data": "2027-01-06",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-06-01-tela-1.jpg",
+        "janeiro-2027/post-06-01-tela-2.jpg",
+        "janeiro-2027/post-06-01-tela-3.jpg",
+        "janeiro-2027/post-06-01-tela-4.jpg"
+      ],
+      "legenda": "Pulou um número na sequência? 🔎 Vale investigar antes de fechar o mês. Salve este post para a próxima conferência. 📌\n\n#contabilidade #contador #departamentofiscal #notafiscal #dicascontabeis"
     },
     {
       "id": "story-2027-01-06",
@@ -62,6 +134,17 @@
       ]
     },
     {
+      "id": "feed-2027-01-07",
+      "tipo": "imagem",
+      "data": "2027-01-07",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-07-01.jpg"
+      ],
+      "legenda": "Procurar XML na pasta de downloads ninguém merece. 😩 O Nota em Lote organiza os arquivos no seu computador por empresa e por mês. 📁 Peça uma demonstração no direct.\n\n#contabilidade #contador #xml #notafiscaleletronica #escritoriocontabil"
+    },
+    {
       "id": "story-2027-01-07",
       "tipo": "story",
       "data": "2027-01-07",
@@ -70,6 +153,19 @@
       "arquivos": [
         "janeiro-2027/stories/story-07-01.mp4"
       ]
+    },
+    {
+      "id": "feed-2027-01-08",
+      "tipo": "reel",
+      "data": "2027-01-08",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/video-08-01-faltou-nota.mp4"
+      ],
+      "capa": "janeiro-2027/video-08-01-faltou-nota-capa.jpg",
+      "ia": true,
+      "legenda": "Da lista de notas ao que falta baixar, direto na tela do programa. 🔎 Quer ver no seu escritório? Manda \"demonstração\" no direct.\n\n#contabilidade #contador #notafiscal #sefaz #departamentofiscal"
     },
     {
       "id": "story-2027-01-08",
@@ -82,6 +178,17 @@
       ]
     },
     {
+      "id": "feed-2027-01-09",
+      "tipo": "imagem",
+      "data": "2027-01-09",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-09-01.jpg"
+      ],
+      "legenda": "A, B, C ou D? 👇 Responde nos comentários. Se for outra coisa, conta também.\n\n#contabilidade #contador #escritoriocontabil #fechamentocontabil #rotinacontabil"
+    },
+    {
       "id": "story-2027-01-09",
       "tipo": "story",
       "data": "2027-01-09",
@@ -90,6 +197,17 @@
       "arquivos": [
         "janeiro-2027/stories/story-09-01.jpg"
       ]
+    },
+    {
+      "id": "feed-2027-01-10",
+      "tipo": "imagem",
+      "data": "2027-01-10",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-10-01.jpg"
+      ],
+      "legenda": "A gente mostra o Nota em Lote e tira suas dúvidas. Manda \"demonstração\" no direct e combinamos o horário. 📩\n\n#contabilidade #contador #escritoriocontabil #sistemacontabil #notafiscal"
     },
     {
       "id": "story-2027-01-10",
@@ -102,6 +220,19 @@
       ]
     },
     {
+      "id": "feed-2027-01-11",
+      "tipo": "reel",
+      "data": "2027-01-11",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/video-11-01-empresa-por-empresa.mp4"
+      ],
+      "capa": "janeiro-2027/video-11-01-empresa-por-empresa-capa.jpg",
+      "ia": true,
+      "legenda": "Entra no portal, baixa, sai, entra na próxima. 🔁 Se essa é a sua rotina, assiste até o fim. E conta aqui: como o seu escritório baixa as notas hoje?\n\n#contabilidade #contador #sefaz #notafiscal #rotinacontabil"
+    },
+    {
       "id": "story-2027-01-11",
       "tipo": "story",
       "data": "2027-01-11",
@@ -110,6 +241,17 @@
       "arquivos": [
         "janeiro-2027/stories/story-11-01.jpg"
       ]
+    },
+    {
+      "id": "feed-2027-01-12",
+      "tipo": "imagem",
+      "data": "2027-01-12",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-12-01.jpg"
+      ],
+      "legenda": "Preencha a planilha modelo com CNPJ, inscrição estadual, senha da SEFAZ e regime. O Nota em Lote consulta o CNPJ e completa o cadastro. ✅ Quer ver a importação? Chama no direct.\n\n#contabilidade #contador #escritoriocontabil #sefaz #automacaocontabil"
     },
     {
       "id": "story-2027-01-12",
@@ -122,6 +264,20 @@
       ]
     },
     {
+      "id": "feed-2027-01-13",
+      "tipo": "carrossel",
+      "data": "2027-01-13",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-13-01-tela-1.jpg",
+        "janeiro-2027/post-13-01-tela-2.jpg",
+        "janeiro-2027/post-13-01-tela-3.jpg",
+        "janeiro-2027/post-13-01-tela-4.jpg"
+      ],
+      "legenda": "Nota que ninguém enviou, XML espalhado e falta descoberta tarde demais. Qual deles aparece mais no seu escritório? Responde com 1, 2 ou 3. 👇\n\n#contabilidade #contador #fechamentocontabil #notafiscal #xml"
+    },
+    {
       "id": "story-2027-01-13",
       "tipo": "story",
       "data": "2027-01-13",
@@ -132,6 +288,17 @@
       ]
     },
     {
+      "id": "feed-2027-01-14",
+      "tipo": "imagem",
+      "data": "2027-01-14",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-14-01.jpg"
+      ],
+      "legenda": "Você escolhe na hora de baixar: planilhas e XML das notas, ou só as planilhas. 📊 Qual opção serviria melhor para o seu escritório?\n\n#contabilidade #contador #notafiscaleletronica #xml #departamentofiscal"
+    },
+    {
       "id": "story-2027-01-14",
       "tipo": "story",
       "data": "2027-01-14",
@@ -140,6 +307,17 @@
       "arquivos": [
         "janeiro-2027/stories/story-14-01.jpg"
       ]
+    },
+    {
+      "id": "feed-2027-01-15",
+      "tipo": "imagem",
+      "data": "2027-01-15",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-15-01.jpg"
+      ],
+      "legenda": "O Nota em Lote é instalado no computador, com Windows 10 ou 11, e usa internet para buscar as notas. 💻 Ficou outra dúvida? Pergunta aqui que a gente responde.\n\n#contabilidade #contador #sistemacontabil #sefaz #escritoriocontabil"
     },
     {
       "id": "story-2027-01-15",
@@ -172,6 +350,20 @@
       ]
     },
     {
+      "id": "feed-2027-01-18",
+      "tipo": "carrossel",
+      "data": "2027-01-18",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-18-01-tela-1.jpg",
+        "janeiro-2027/post-18-01-tela-2.jpg",
+        "janeiro-2027/post-18-01-tela-3.jpg",
+        "janeiro-2027/post-18-01-tela-4.jpg"
+      ],
+      "legenda": "O DAS do Simples vence nesta quarta, dia 20. 📅 Antes de apurar, confira se as notas de dezembro estão completas, veja as canceladas e cobre do cliente o que faltar. Salva este checklist. ✅\n\n#contabilidade #contador #simplesnacional #das #departamentofiscal"
+    },
+    {
       "id": "story-2027-01-18",
       "tipo": "story",
       "data": "2027-01-18",
@@ -180,6 +372,17 @@
       "arquivos": [
         "janeiro-2027/stories/story-18-01.mp4"
       ]
+    },
+    {
+      "id": "feed-2027-01-19",
+      "tipo": "imagem",
+      "data": "2027-01-19",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-19-01.jpg"
+      ],
+      "legenda": "Baixadas de um lado, faltantes do outro. Na conferência do Nota em Lote, você vê o que falta por empresa e competência e clica em \"Baixar faltantes\". 👀 Quer ver na sua rotina? Chama no direct.\n\n#contabilidade #contador #notafiscal #sefaz #departamentofiscal"
     },
     {
       "id": "story-2027-01-19",
@@ -192,6 +395,17 @@
       ]
     },
     {
+      "id": "feed-2027-01-20",
+      "tipo": "imagem",
+      "data": "2027-01-20",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-20-01.jpg"
+      ],
+      "legenda": "Hoje vence o DAS do Simples. 📅 Resume o seu fechamento em um emoji aqui nos comentários. 👇\n\n#contabilidade #contador #simplesnacional #das #fechamentocontabil"
+    },
+    {
       "id": "story-2027-01-20",
       "tipo": "story",
       "data": "2027-01-20",
@@ -202,6 +416,17 @@
       ]
     },
     {
+      "id": "feed-2027-01-21",
+      "tipo": "imagem",
+      "data": "2027-01-21",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-21-01.jpg"
+      ],
+      "legenda": "De um lado, repetir o mesmo caminho em cada empresa. Do outro, uma busca para todas. ✅ Como está o seu escritório hoje? Se quiser ver o outro lado, manda \"demonstração\" no direct.\n\n#contabilidade #contador #escritoriocontabil #notafiscal #automacaocontabil"
+    },
+    {
       "id": "story-2027-01-21",
       "tipo": "story",
       "data": "2027-01-21",
@@ -210,6 +435,19 @@
       "arquivos": [
         "janeiro-2027/stories/story-21-01.jpg"
       ]
+    },
+    {
+      "id": "feed-2027-01-22",
+      "tipo": "reel",
+      "data": "2027-01-22",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/video-22-01-download-em-lote.mp4"
+      ],
+      "capa": "janeiro-2027/video-22-01-download-em-lote-capa.jpg",
+      "ia": true,
+      "legenda": "É o programa buscando as notas na SEFAZ, uma empresa atrás da outra. Quer ver ao vivo? 👀 Manda \"demonstração\" no direct.\n\n#contabilidade #contador #sefaz #notafiscaleletronica #automacaocontabil"
     },
     {
       "id": "story-2027-01-22",
@@ -242,6 +480,17 @@
       ]
     },
     {
+      "id": "feed-2027-01-25",
+      "tipo": "imagem",
+      "data": "2027-01-25",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-25-01.jpg"
+      ],
+      "legenda": "Pequeno, médio ou grande: se o seu escritório baixa notas de várias empresas, o Nota em Lote é para você. 🤝 Conta no direct como é a sua rotina.\n\n#contabilidade #contador #escritoriocontabil #gestaocontabil #notafiscal"
+    },
+    {
       "id": "story-2027-01-25",
       "tipo": "story",
       "data": "2027-01-25",
@@ -250,6 +499,17 @@
       "arquivos": [
         "janeiro-2027/stories/story-25-01.jpg"
       ]
+    },
+    {
+      "id": "feed-2027-01-26",
+      "tipo": "imagem",
+      "data": "2027-01-26",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-26-01.jpg"
+      ],
+      "legenda": "O Nota em Lote busca na SEFAZ as notas de entrada e de saída das empresas cadastradas. 📥📤 Quer ver como elas aparecem na tela? Chama no direct.\n\n#contabilidade #contador #departamentofiscal #sefaz #notafiscal"
     },
     {
       "id": "story-2027-01-26",
