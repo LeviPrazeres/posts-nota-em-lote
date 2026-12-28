@@ -2,6 +2,16 @@
   "conta": "synexai_oficial",
   "itens": [
     {
+      "id": "teste-story-2026-12-28",
+      "tipo": "story",
+      "data": "2026-12-28",
+      "hora": "17:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/stories/story-01-01.mp4"
+      ]
+    },
+    {
       "id": "feed-2027-01-01",
       "tipo": "imagem",
       "data": "2027-01-01",
