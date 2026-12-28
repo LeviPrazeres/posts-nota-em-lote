@@ -38,6 +38,41 @@
       "legenda": "O que mudou para o seu escritório nesta semana: reforma, salário mínimo, split payment e Dmed. 📰 Arrasta para ver o que fazer em cada caso e salva para mostrar à equipe. Qual dessas mais mexe com os seus clientes?\n\n#contabilidade #contador #reformatributaria #salariominimo #escritoriocontabil"
     },
     {
+      "id": "feed-2026-12-29",
+      "tipo": "imagem",
+      "data": "2026-12-29",
+      "hora": "10:00",
+      "ativo": true,
+      "arquivos": [
+        "dicas/dica-29-12.jpg"
+      ],
+      "legenda": "Nota com erro? O prazo geral para cancelar a NF-e é de 24 horas depois da autorização, e só se a mercadoria ainda não saiu. ⏰ A SEFAZ da sua região pode ter outro prazo, então confira antes. Manda para aquele cliente que avisa tarde demais.\n\n#contabilidade #contador #notafiscaleletronica #nfe #departamentofiscal"
+    },
+    {
+      "id": "feed-2026-12-30",
+      "tipo": "carrossel",
+      "data": "2026-12-30",
+      "hora": "10:00",
+      "ativo": true,
+      "arquivos": [
+        "dicas/dica-30-12-tela-1.jpg",
+        "dicas/dica-30-12-tela-2.jpg",
+        "dicas/dica-30-12-tela-3.jpg"
+      ],
+      "legenda": "A cobrança da CBS e do IBS ficou para 1º de março. 📅 Até lá, quem já é obrigado continua destacando os dois na nota, e o Simples que não optou pelo regime regular está dispensado. A decisão ainda passa pelo Plenário do STF. Já avisou seus clientes?\n\n#contabilidade #contador #reformatributaria #notafiscal #simplesnacional"
+    },
+    {
+      "id": "feed-2026-12-31",
+      "tipo": "imagem",
+      "data": "2026-12-31",
+      "hora": "10:00",
+      "ativo": true,
+      "arquivos": [
+        "dicas/post-31-12.jpg"
+      ],
+      "legenda": "A nota do seu ano chegou. 🧾 Qual item faltou nessa lista? Conta nos comentários. Obrigado por acompanhar a gente e um ótimo 2027! 🎉\n\n#contabilidade #contador #vidadecontador #escritoriocontabil #feliz2027"
+    },
+    {
       "id": "feed-2027-01-01",
       "tipo": "imagem",
       "data": "2027-01-01",
@@ -46,7 +81,7 @@
       "arquivos": [
         "janeiro-2027/post-01-01.jpg"
       ],
-      "legenda": "Somos a Synex AI e criamos o Nota em Lote, um programa para escritórios de contabilidade baixarem as notas da SEFAZ em lote. Segue a gente para conhecer. Feliz ano novo! 🎉\n\n#contabilidade #contador #escritoriocontabil #notafiscal #synexai"
+      "legenda": "Ano novo, perfil com uma missão: facilitar a vida do contador. Por aqui você vai ver dicas, novidades da contabilidade e o Nota em Lote, nosso programa que baixa as notas da SEFAZ em lote. Segue a gente. Feliz ano novo! 🎉\n\n#contabilidade #contador #escritoriocontabil #notafiscal #synexai"
     },
     {
       "id": "story-2027-01-01",
@@ -81,17 +116,14 @@
     },
     {
       "id": "feed-2027-01-03",
-      "tipo": "carrossel",
+      "tipo": "imagem",
       "data": "2027-01-03",
       "hora": "10:00",
       "ativo": true,
       "arquivos": [
-        "janeiro-2027/post-03-01-tela-1.jpg",
-        "janeiro-2027/post-03-01-tela-2.jpg",
-        "janeiro-2027/post-03-01-tela-3.jpg",
-        "janeiro-2027/post-03-01-tela-4.jpg"
+        "dicas/dica-03-01.jpg"
       ],
-      "legenda": "São três passos: importe as empresas por planilha, escolha o que baixar e confira o que falta. ✅ Arrasta para ver cada um e salva para mostrar à equipe.\n\n#contabilidade #contador #escritoriocontabil #sefaz #automacaocontabil"
+      "legenda": "Tarefa repetida cansa e abre espaço para erro. Escolha uma destas três para tirar da sua mão este ano. ✅ Qual delas você ainda faz à mão? Conta aqui.\n\n#contabilidade #contador #escritoriocontabil #automacaocontabil #rotinacontabil"
     },
     {
       "id": "story-2027-01-03",
@@ -131,9 +163,9 @@
       "hora": "10:00",
       "ativo": true,
       "arquivos": [
-        "janeiro-2027/post-05-01.jpg"
+        "dicas/dica-05-01.jpg"
       ],
-      "legenda": "Simples Nacional, Lucro Presumido, Lucro Real e MEI: no painel do Nota em Lote, você filtra as empresas por regime. 📊 Quer ver na prática? Chama no direct.\n\n#contabilidade #contador #simplesnacional #lucropresumido #lucroreal"
+      "legenda": "O mínimo passou para R$ 1.743 em 1º de janeiro. Confira a folha, os pró-labores no piso e avise o cliente MEI: a guia que vence em janeiro ainda usa o valor antigo. 📌 Salva para o fechamento da folha.\n\n#contabilidade #contador #salariominimo #departamentopessoal #mei"
     },
     {
       "id": "story-2027-01-05",
@@ -176,9 +208,9 @@
       "hora": "10:00",
       "ativo": true,
       "arquivos": [
-        "janeiro-2027/post-07-01.jpg"
+        "dicas/dica-07-01.jpg"
       ],
-      "legenda": "Procurar XML na pasta de downloads ninguém merece. 😩 O Nota em Lote organiza os arquivos no seu computador por empresa e por mês. 📁 Peça uma demonstração no direct.\n\n#contabilidade #contador #xml #notafiscaleletronica #escritoriocontabil"
+      "legenda": "Tem cliente que acha que a carta de correção resolve tudo. Não resolve. 😅 Valor, imposto, quantidade, troca de destinatário e data ficam de fora. Manda este post para ele antes do próximo pedido.\n\n#contabilidade #contador #cartadecorrecao #notafiscaleletronica #departamentofiscal"
     },
     {
       "id": "story-2027-01-07",
@@ -241,9 +273,9 @@
       "hora": "10:00",
       "ativo": true,
       "arquivos": [
-        "janeiro-2027/post-10-01.jpg"
+        "dicas/dica-10-01.jpg"
       ],
-      "legenda": "A gente mostra o Nota em Lote e tira suas dúvidas. Manda \"demonstração\" no direct e combinamos o horário. 📩\n\n#contabilidade #contador #escritoriocontabil #sistemacontabil #notafiscal"
+      "legenda": "Cinco atalhos para mexer menos no mouse. ⌨️ Valem para o Excel em português, no Windows. Qual atalho você usa todo dia e não está aqui?\n\n#contabilidade #contador #excel #dicasdeexcel #fechamentocontabil"
     },
     {
       "id": "story-2027-01-10",
@@ -285,9 +317,9 @@
       "hora": "10:00",
       "ativo": true,
       "arquivos": [
-        "janeiro-2027/post-12-01.jpg"
+        "dicas/dica-12-01.jpg"
       ],
-      "legenda": "Preencha a planilha modelo com CNPJ, inscrição estadual, senha da SEFAZ e regime. O Nota em Lote consulta o CNPJ e completa o cadastro. ✅ Quer ver a importação? Chama no direct.\n\n#contabilidade #contador #escritoriocontabil #sefaz #automacaocontabil"
+      "legenda": "Cada problema na nota tem um caminho. A venda não aconteceu: cancele, se ainda estiver no prazo. Erro que não mexe em valor nem imposto: carta de correção. Número pulado: inutilize. 📌 Salva para consultar quando o cliente ligar.\n\n#contabilidade #contador #notafiscaleletronica #nfe #departamentofiscal"
     },
     {
       "id": "story-2027-01-12",
@@ -330,9 +362,9 @@
       "hora": "10:00",
       "ativo": true,
       "arquivos": [
-        "janeiro-2027/post-14-01.jpg"
+        "dicas/dica-14-01.jpg"
       ],
-      "legenda": "Você escolhe na hora de baixar: planilhas e XML das notas, ou só as planilhas. 📊 Qual opção serviria melhor para o seu escritório?\n\n#contabilidade #contador #notafiscaleletronica #xml #departamentofiscal"
+      "legenda": "Site falso de guia aparece até em busca na internet. 🚨 Antes de pagar o DAS, confira o endereço do site e o destinatário do Pix. Compartilha com os seus clientes MEI.\n\n#contabilidade #contador #mei #das #golpe"
     },
     {
       "id": "story-2027-01-14",
@@ -351,9 +383,9 @@
       "hora": "10:00",
       "ativo": true,
       "arquivos": [
-        "janeiro-2027/post-15-01.jpg"
+        "dicas/dica-15-01.jpg"
       ],
-      "legenda": "O Nota em Lote é instalado no computador, com Windows 10 ou 11, e usa internet para buscar as notas. 💻 Ficou outra dúvida? Pergunta aqui que a gente responde.\n\n#contabilidade #contador #sistemacontabil #sefaz #escritoriocontabil"
+      "legenda": "CFOP que começa com 5, 6 ou 7 é de saída. Na entrada, o primeiro número vira 1, 2 ou 3. 🔎 Filtre a sua planilha de entradas por esses números e ache os erros antes do fechamento.\n\n#contabilidade #contador #cfop #departamentofiscal #escritafiscal"
     },
     {
       "id": "story-2027-01-15",
@@ -364,6 +396,17 @@
       "arquivos": [
         "janeiro-2027/stories/story-15-01.jpg"
       ]
+    },
+    {
+      "id": "feed-2027-01-16",
+      "tipo": "imagem",
+      "data": "2027-01-16",
+      "hora": "10:00",
+      "ativo": true,
+      "arquivos": [
+        "dicas/dica-16-01.jpg"
+      ],
+      "legenda": "O destinatário tem 90 dias, contados da autorização da NF-e, para confirmar, desconhecer ou informar que a operação não foi realizada. ⏳ Se não fizer nada, a nota conta como confirmada. Antes eram 180 dias. Como o seu escritório acompanha isso?\n\n#contabilidade #contador #notafiscaleletronica #departamentofiscal #nfe"
     },
     {
       "id": "story-2027-01-16",
@@ -458,9 +501,9 @@
       "hora": "10:00",
       "ativo": true,
       "arquivos": [
-        "janeiro-2027/post-21-01.jpg"
+        "dicas/dica-21-01.jpg"
       ],
-      "legenda": "De um lado, repetir o mesmo caminho em cada empresa. Do outro, uma busca para todas. ✅ Como está o seu escritório hoje? Se quiser ver o outro lado, manda \"demonstração\" no direct.\n\n#contabilidade #contador #escritoriocontabil #notafiscal #automacaocontabil"
+      "legenda": "Clínica, consultório com CNPJ e operadora de plano de saúde: vale checar um por um. 🩺 Pedir os dados agora evita a correria de fevereiro. Quantos clientes da saúde você atende?\n\n#contabilidade #contador #dmed #contabilidademedica #obrigacoesacessorias"
     },
     {
       "id": "story-2027-01-21",
@@ -496,6 +539,17 @@
       ]
     },
     {
+      "id": "feed-2027-01-23",
+      "tipo": "imagem",
+      "data": "2027-01-23",
+      "hora": "10:00",
+      "ativo": true,
+      "arquivos": [
+        "dicas/dica-23-01.jpg"
+      ],
+      "legenda": "Os 11 anos são o prazo mínimo de guarda da Receita e dos Estados. Para a empresa, a regra geral continua em 5 anos, e pode ser mais se houver processo. 📁 Você já ouviu essa confusão por aí? Salva para mostrar ao cliente.\n\n#contabilidade #contador #xml #notafiscaleletronica #dicascontabeis"
+    },
+    {
       "id": "story-2027-01-23",
       "tipo": "story",
       "data": "2027-01-23",
@@ -522,9 +576,9 @@
       "hora": "10:00",
       "ativo": true,
       "arquivos": [
-        "janeiro-2027/post-25-01.jpg"
+        "dicas/dica-25-01.jpg"
       ],
-      "legenda": "Pequeno, médio ou grande: se o seu escritório baixa notas de várias empresas, o Nota em Lote é para você. 🤝 Conta no direct como é a sua rotina.\n\n#contabilidade #contador #escritoriocontabil #gestaocontabil #notafiscal"
+      "legenda": "O informe sai em fevereiro, mas o erro nasce no cadastro. Confira estes três pontos agora e entregue com calma. 📄 Qual deles dá mais trabalho aí?\n\n#contabilidade #contador #informederendimentos #departamentopessoal #esocial"
     },
     {
       "id": "story-2027-01-25",
@@ -543,9 +597,9 @@
       "hora": "10:00",
       "ativo": true,
       "arquivos": [
-        "janeiro-2027/post-26-01.jpg"
+        "dicas/dica-26-01.jpg"
       ],
-      "legenda": "O Nota em Lote busca na SEFAZ as notas de entrada e de saída das empresas cadastradas. 📥📤 Quer ver como elas aparecem na tela? Chama no direct.\n\n#contabilidade #contador #departamentofiscal #sefaz #notafiscal"
+      "legenda": "Coloque na coluna A as notas da SEFAZ e na B as que você lançou. A fórmula mostra o que falta: =SE(ÉERROS(CORRESP(A2;B:B;0));\"Falta\";\"OK\") 📊 Deixe as duas colunas no mesmo formato, texto ou número. Salva para o próximo fechamento.\n\n#contabilidade #contador #excel #notafiscal #fechamentocontabil"
     },
     {
       "id": "story-2027-01-26",
@@ -625,6 +679,17 @@
       "arquivos": [
         "janeiro-2027/stories/story-29-01.mp4"
       ]
+    },
+    {
+      "id": "feed-2027-01-30",
+      "tipo": "imagem",
+      "data": "2027-01-30",
+      "hora": "10:00",
+      "ativo": true,
+      "arquivos": [
+        "dicas/dica-30-01.jpg"
+      ],
+      "legenda": "A cobrança da CBS e do IBS começa em 1º de março. ✅ Use fevereiro para revisar as notas dos seus clientes e avisar quem é do Simples. Qual desses três pontos está mais atrasado aí?\n\n#contabilidade #contador #reformatributaria #simplesnacional #departamentofiscal"
     },
     {
       "id": "story-2027-01-30",
