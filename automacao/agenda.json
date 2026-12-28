@@ -12,6 +12,17 @@
       ]
     },
     {
+      "id": "teste-feed-2026-12-28",
+      "tipo": "imagem",
+      "data": "2026-12-28",
+      "hora": "17:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/post-01-01.jpg"
+      ],
+      "legenda": "Somos a Synex AI e criamos o Nota em Lote, um programa para escritórios de contabilidade baixarem as notas da SEFAZ em lote. Segue a gente para conhecer. 👋\n\n#contabilidade #contador #escritoriocontabil #notafiscal #synexai"
+    },
+    {
       "id": "feed-2027-01-01",
       "tipo": "imagem",
       "data": "2027-01-01",
@@ -48,7 +59,7 @@
       "tipo": "story",
       "data": "2027-01-02",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-02-01.jpg"
       ]
@@ -72,7 +83,7 @@
       "tipo": "story",
       "data": "2027-01-03",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-03-01.jpg"
       ]
@@ -93,7 +104,7 @@
       "tipo": "story",
       "data": "2027-01-04",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-04-01.mp4"
       ]
@@ -114,7 +125,7 @@
       "tipo": "story",
       "data": "2027-01-05",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-05-01.jpg"
       ]
@@ -138,7 +149,7 @@
       "tipo": "story",
       "data": "2027-01-06",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-06-01.mp4"
       ]
@@ -159,7 +170,7 @@
       "tipo": "story",
       "data": "2027-01-07",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-07-01.mp4"
       ]
@@ -182,7 +193,7 @@
       "tipo": "story",
       "data": "2027-01-08",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-08-01.jpg"
       ]
@@ -203,7 +214,7 @@
       "tipo": "story",
       "data": "2027-01-09",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-09-01.jpg"
       ]
@@ -224,7 +235,7 @@
       "tipo": "story",
       "data": "2027-01-10",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-10-01.jpg"
       ]
@@ -247,7 +258,7 @@
       "tipo": "story",
       "data": "2027-01-11",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-11-01.jpg"
       ]
@@ -268,7 +279,7 @@
       "tipo": "story",
       "data": "2027-01-12",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-12-01.mp4"
       ]
@@ -292,7 +303,7 @@
       "tipo": "story",
       "data": "2027-01-13",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-13-01.jpg"
       ]
@@ -313,7 +324,7 @@
       "tipo": "story",
       "data": "2027-01-14",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-14-01.jpg"
       ]
@@ -334,7 +345,7 @@
       "tipo": "story",
       "data": "2027-01-15",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-15-01.jpg"
       ]
@@ -344,7 +355,7 @@
       "tipo": "story",
       "data": "2027-01-16",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-16-01.jpg"
       ]
@@ -354,7 +365,7 @@
       "tipo": "story",
       "data": "2027-01-17",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-17-01.jpg"
       ]
@@ -378,7 +389,7 @@
       "tipo": "story",
       "data": "2027-01-18",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-18-01.mp4"
       ]
@@ -399,7 +410,7 @@
       "tipo": "story",
       "data": "2027-01-19",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-19-01.mp4"
       ]
@@ -420,7 +431,7 @@
       "tipo": "story",
       "data": "2027-01-20",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-20-01.mp4"
       ]
@@ -441,7 +452,7 @@
       "tipo": "story",
       "data": "2027-01-21",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-21-01.jpg"
       ]
@@ -464,7 +475,7 @@
       "tipo": "story",
       "data": "2027-01-22",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-22-01.jpg"
       ]
@@ -474,7 +485,7 @@
       "tipo": "story",
       "data": "2027-01-23",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-23-01.jpg"
       ]
@@ -484,7 +495,7 @@
       "tipo": "story",
       "data": "2027-01-24",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-24-01.jpg"
       ]
@@ -505,7 +516,7 @@
       "tipo": "story",
       "data": "2027-01-25",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-25-01.jpg"
       ]
@@ -526,7 +537,7 @@
       "tipo": "story",
       "data": "2027-01-26",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-26-01.jpg"
       ]
@@ -551,7 +562,7 @@
       "tipo": "story",
       "data": "2027-01-27",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-27-01.jpg"
       ]
@@ -574,7 +585,7 @@
       "tipo": "story",
       "data": "2027-01-28",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-28-01.mp4"
       ]
@@ -595,7 +606,7 @@
       "tipo": "story",
       "data": "2027-01-29",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-29-01.mp4"
       ]
@@ -605,7 +616,7 @@
       "tipo": "story",
       "data": "2027-01-30",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-30-01.jpg"
       ]
@@ -615,7 +626,7 @@
       "tipo": "story",
       "data": "2027-01-31",
       "hora": "12:00",
-      "ativo": false,
+      "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-31-01.jpg"
       ]
