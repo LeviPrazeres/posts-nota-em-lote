@@ -1,0 +1,39 @@
+name: Publicar no Instagram
+
+on:
+  schedule:
+    # A cada 30 minutos, das 10h às 21h de Brasília. O script publica só o que já venceu hoje.
+    - cron: '7,37 10-21 * * *'
+      timezone: 'America/Sao_Paulo'
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'teste = confere tudo e não publica; publicar = publica o que já venceu hoje'
+        type: choice
+        options: [teste, publicar]
+        default: teste
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: publicar-instagram
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    # Enquanto a variável PUBLICAR não for "sim", o agendamento não faz nada.
+    if: github.event_name == 'workflow_dispatch' || vars.PUBLICAR == 'sim'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Publicar
+        run: node automacao/publicar.mjs
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          MODO: ${{ inputs.modo || 'publicar' }}
+          GITHUB_TOKEN: ${{ github.token }}

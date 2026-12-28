@@ -1,0 +1,354 @@
+{
+  "conta": "synexai_oficial",
+  "itens": [
+    {
+      "id": "story-2027-01-01",
+      "tipo": "story",
+      "data": "2027-01-01",
+      "hora": "12:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/stories/story-01-01.mp4"
+      ]
+    },
+    {
+      "id": "story-2027-01-02",
+      "tipo": "story",
+      "data": "2027-01-02",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-02-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-03",
+      "tipo": "story",
+      "data": "2027-01-03",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-03-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-04",
+      "tipo": "story",
+      "data": "2027-01-04",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-04-01.mp4"
+      ]
+    },
+    {
+      "id": "story-2027-01-05",
+      "tipo": "story",
+      "data": "2027-01-05",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-05-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-06",
+      "tipo": "story",
+      "data": "2027-01-06",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-06-01.mp4"
+      ]
+    },
+    {
+      "id": "story-2027-01-07",
+      "tipo": "story",
+      "data": "2027-01-07",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-07-01.mp4"
+      ]
+    },
+    {
+      "id": "story-2027-01-08",
+      "tipo": "story",
+      "data": "2027-01-08",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-08-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-09",
+      "tipo": "story",
+      "data": "2027-01-09",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-09-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-10",
+      "tipo": "story",
+      "data": "2027-01-10",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-10-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-11",
+      "tipo": "story",
+      "data": "2027-01-11",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-11-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-12",
+      "tipo": "story",
+      "data": "2027-01-12",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-12-01.mp4"
+      ]
+    },
+    {
+      "id": "story-2027-01-13",
+      "tipo": "story",
+      "data": "2027-01-13",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-13-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-14",
+      "tipo": "story",
+      "data": "2027-01-14",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-14-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-15",
+      "tipo": "story",
+      "data": "2027-01-15",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-15-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-16",
+      "tipo": "story",
+      "data": "2027-01-16",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-16-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-17",
+      "tipo": "story",
+      "data": "2027-01-17",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-17-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-18",
+      "tipo": "story",
+      "data": "2027-01-18",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-18-01.mp4"
+      ]
+    },
+    {
+      "id": "story-2027-01-19",
+      "tipo": "story",
+      "data": "2027-01-19",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-19-01.mp4"
+      ]
+    },
+    {
+      "id": "story-2027-01-20",
+      "tipo": "story",
+      "data": "2027-01-20",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-20-01.mp4"
+      ]
+    },
+    {
+      "id": "story-2027-01-21",
+      "tipo": "story",
+      "data": "2027-01-21",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-21-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-22",
+      "tipo": "story",
+      "data": "2027-01-22",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-22-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-23",
+      "tipo": "story",
+      "data": "2027-01-23",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-23-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-24",
+      "tipo": "story",
+      "data": "2027-01-24",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-24-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-25",
+      "tipo": "story",
+      "data": "2027-01-25",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-25-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-26",
+      "tipo": "story",
+      "data": "2027-01-26",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-26-01.jpg"
+      ]
+    },
+    {
+      "id": "feed-2027-01-27",
+      "tipo": "carrossel",
+      "data": "2027-01-27",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-27-01-tela-1.jpg",
+        "janeiro-2027/post-27-01-tela-2.jpg",
+        "janeiro-2027/post-27-01-tela-3.jpg",
+        "janeiro-2027/post-27-01-tela-4.jpg",
+        "janeiro-2027/post-27-01-tela-5.jpg"
+      ],
+      "legenda": "CNPJ, inscrição estadual, senha da SEFAZ e regime. 📋 Com esses dados, a empresa já pode entrar na planilha de importação do Nota em Lote. Salva para o próximo cliente que chegar. 📌\n\n#contabilidade #contador #escritoriocontabil #sefaz #rotinacontabil"
+    },
+    {
+      "id": "story-2027-01-27",
+      "tipo": "story",
+      "data": "2027-01-27",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-27-01.jpg"
+      ]
+    },
+    {
+      "id": "feed-2027-01-28",
+      "tipo": "reel",
+      "data": "2027-01-28",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/video-28-01-do-zero-ao-download.mp4"
+      ],
+      "capa": "janeiro-2027/video-28-01-do-zero-ao-download-capa.jpg",
+      "ia": true,
+      "legenda": "Da planilha de empresas até as notas no computador, passo a passo na tela do programa. 🎬 Ficou alguma dúvida? Pergunta aqui. 👇\n\n#contabilidade #contador #sefaz #notafiscaleletronica #automacaocontabil"
+    },
+    {
+      "id": "story-2027-01-28",
+      "tipo": "story",
+      "data": "2027-01-28",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-28-01.mp4"
+      ]
+    },
+    {
+      "id": "feed-2027-01-29",
+      "tipo": "imagem",
+      "data": "2027-01-29",
+      "hora": "10:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/post-29-01.jpg"
+      ],
+      "legenda": "Fevereiro vem aí, com mais um mês para fechar. 📅 Manda \"demonstração\" no direct e a gente mostra o Nota em Lote para você. 📩\n\n#contabilidade #contador #escritoriocontabil #fechamentocontabil #notafiscal"
+    },
+    {
+      "id": "story-2027-01-29",
+      "tipo": "story",
+      "data": "2027-01-29",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-29-01.mp4"
+      ]
+    },
+    {
+      "id": "story-2027-01-30",
+      "tipo": "story",
+      "data": "2027-01-30",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-30-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-31",
+      "tipo": "story",
+      "data": "2027-01-31",
+      "hora": "12:00",
+      "ativo": false,
+      "arquivos": [
+        "janeiro-2027/stories/story-31-01.jpg"
+      ]
+    }
+  ]
+}
