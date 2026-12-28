@@ -73,6 +73,16 @@
       "legenda": "A nota do seu ano chegou. 🧾 Qual item faltou nessa lista? Conta nos comentários. Obrigado por acompanhar a gente e um ótimo 2027! 🎉\n\n#contabilidade #contador #vidadecontador #escritoriocontabil #feliz2027"
     },
     {
+      "id": "story-2027-01-01-09h",
+      "tipo": "story",
+      "data": "2027-01-01",
+      "hora": "09:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/stories/story-01-01-09h.jpg"
+      ]
+    },
+    {
       "id": "feed-2027-01-01",
       "tipo": "imagem",
       "data": "2027-01-01",
@@ -91,6 +101,26 @@
       "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-01-01.mp4"
+      ]
+    },
+    {
+      "id": "story-2027-01-01-18h",
+      "tipo": "story",
+      "data": "2027-01-01",
+      "hora": "18:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/stories/story-01-01-18h.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-02-09h",
+      "tipo": "story",
+      "data": "2027-01-02",
+      "hora": "09:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/stories/story-02-01-09h.jpg"
       ]
     },
     {
@@ -115,6 +145,26 @@
       ]
     },
     {
+      "id": "story-2027-01-02-18h",
+      "tipo": "story",
+      "data": "2027-01-02",
+      "hora": "18:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/stories/story-02-01-18h.mp4"
+      ]
+    },
+    {
+      "id": "story-2027-01-03-09h",
+      "tipo": "story",
+      "data": "2027-01-03",
+      "hora": "09:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/stories/story-03-01-09h.jpg"
+      ]
+    },
+    {
       "id": "feed-2027-01-03",
       "tipo": "imagem",
       "data": "2027-01-03",
@@ -133,6 +183,26 @@
       "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-03-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-03-18h",
+      "tipo": "story",
+      "data": "2027-01-03",
+      "hora": "18:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/stories/story-03-01-18h.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-04-09h",
+      "tipo": "story",
+      "data": "2027-01-04",
+      "hora": "09:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/stories/story-04-01-09h.jpg"
       ]
     },
     {
@@ -157,6 +227,26 @@
       ]
     },
     {
+      "id": "story-2027-01-04-18h",
+      "tipo": "story",
+      "data": "2027-01-04",
+      "hora": "18:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/stories/story-04-01-18h.mp4"
+      ]
+    },
+    {
+      "id": "story-2027-01-05-09h",
+      "tipo": "story",
+      "data": "2027-01-05",
+      "hora": "09:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/stories/story-05-01-09h.jpg"
+      ]
+    },
+    {
       "id": "feed-2027-01-05",
       "tipo": "imagem",
       "data": "2027-01-05",
@@ -175,6 +265,26 @@
       "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-05-01.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-05-18h",
+      "tipo": "story",
+      "data": "2027-01-05",
+      "hora": "18:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/stories/story-05-01-18h.mp4"
+      ]
+    },
+    {
+      "id": "story-2027-01-06-09h",
+      "tipo": "story",
+      "data": "2027-01-06",
+      "hora": "09:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/stories/story-06-01-09h.jpg"
       ]
     },
     {
@@ -202,6 +312,26 @@
       ]
     },
     {
+      "id": "story-2027-01-06-18h",
+      "tipo": "story",
+      "data": "2027-01-06",
+      "hora": "18:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/stories/story-06-01-18h.jpg"
+      ]
+    },
+    {
+      "id": "story-2027-01-07-09h",
+      "tipo": "story",
+      "data": "2027-01-07",
+      "hora": "09:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/stories/story-07-01-09h.jpg"
+      ]
+    },
+    {
       "id": "feed-2027-01-07",
       "tipo": "imagem",
       "data": "2027-01-07",
@@ -220,6 +350,16 @@
       "ativo": true,
       "arquivos": [
         "janeiro-2027/stories/story-07-01.mp4"
+      ]
+    },
+    {
+      "id": "story-2027-01-07-18h",
+      "tipo": "story",
+      "data": "2027-01-07",
+      "hora": "18:00",
+      "ativo": true,
+      "arquivos": [
+        "janeiro-2027/stories/story-07-01-18h.jpg"
       ]
     },
     {
