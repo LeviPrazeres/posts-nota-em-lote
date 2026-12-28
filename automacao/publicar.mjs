@@ -11,7 +11,6 @@ const REGISTRO = join(PASTA, 'publicados.json');
 const REPO = process.env.GITHUB_REPOSITORY || 'LeviPrazeres/posts-nota-em-lote';
 const ESPERA_MS = Number(process.env.ESPERA_MS || 15000);
 const TESTE = process.env.MODO !== 'publicar';
-const SO_CHAVE = process.env.MODO === 'chave';
 const TOKEN = (process.env.INSTAGRAM_TOKEN || '').trim();
 // Tokens que começam com IG vêm do login antigo do Instagram; os demais, do Unified Login da Meta.
 const LOGIN_ANTIGO = TOKEN.startsWith('IG');
@@ -64,14 +63,6 @@ async function encontrarConta(esperada) {
     throw new Error(`O token dá acesso a ${nomes}, mas a agenda é de ${esperada}. Nada foi publicado.`);
   }
   return conta.id;
-}
-
-// Mostra só o tipo e a data de validade, nunca a chave: o registro do GitHub é público.
-async function conferirValidade() {
-  if (LOGIN_ANTIGO) return console.log('Chave do login antigo: vence 60 dias depois de gerada.');
-  const { data } = await instagram('GET', 'debug_token', { input_token: TOKEN });
-  const dia = (s) => (s ? agoraEmBrasilia(new Date(s * 1000)).dia : 'não vence');
-  console.log(`Chave ${data.type}: validade ${dia(data.expires_at)}; acesso aos dados ${dia(data.data_access_expires_at)}.`);
 }
 
 async function esperarPronto(id) {
@@ -148,7 +139,6 @@ async function avisar(falhas) {
 
 async function principal() {
   if (!TOKEN) throw new Error('Falta o segredo INSTAGRAM_TOKEN no repositório.');
-  if (SO_CHAVE) return conferirValidade();
   const { conta: esperada, itens } = lerJson(join(PASTA, 'agenda.json'));
   const registro = lerJson(REGISTRO);
   const agora = agoraEmBrasilia();
